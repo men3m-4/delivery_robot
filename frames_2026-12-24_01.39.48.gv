@@ -1,0 +1,25 @@
+digraph G {
+"base_link" -> "door_1_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "door_2_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "door_3_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "door_4_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "drive_left_wheel_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "drive_right_wheel_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "front_left_caster_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"front_left_caster_link" -> "front_left_wheel_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "front_right_caster_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"front_right_caster_link" -> "front_right_wheel_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "rear_left_caster_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"rear_left_caster_link" -> "rear_left_wheel_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "rear_right_caster_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"rear_right_caster_link" -> "rear_right_wheel_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1798061988.327529\nOldest transform: 1798061983.227548\n"];
+"base_link" -> "camera_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "camera_lower_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "camera_top_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "display_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "lidar_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1798061988.341418"[ shape=plaintext ] ;
+}->"base_link";
+}
