@@ -5,7 +5,7 @@ URDF/Xacro description of the Delivery Robot: an enclosed indoor delivery robot 
 ## Specifications
 
 | Property | Value |
-|---|---|---|
+|  ---  |  ---  |
 | Overall size (L x W x H) | 538 x 534 x 1052 mm | 
 | Total mass | 60 kg |
 | Compartments | 4, each 187 x 410 x 280 mm (W x D x H) | 
