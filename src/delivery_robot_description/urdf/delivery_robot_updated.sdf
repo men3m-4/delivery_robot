@@ -1,0 +1,1569 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sdf version="1.11">
+  <model name="delivery_robot">
+    <!-- ============================================================ -->
+    <!-- 01. CHASSIS / BASE LINK -->
+    <!-- Physical chassis, including merged fixed assemblies. -->
+    <!-- ============================================================ -->
+    <link name="base_link">
+      <inertial>
+        <pose>0.0031388962274562591 9.8636414693711905e-06 0.41735996667826919 0 0 0</pose>
+        <mass>52.98854399999999</mass>
+        <inertia>
+          <ixx>6.961658120929334</ixx>
+          <ixy>0.0001459426251022423</ixy>
+          <ixz>-0.14531621770752029</ixz>
+          <iyy>6.7732578838678368</iyy>
+          <iyz>-0.00026931144661593591</iyz>
+          <izz>1.979295548325041</izz>
+        </inertia>
+      </inertial>
+      <collision name="base_link_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_collision.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_1">
+        <pose>0.0015 0 0.30349999999999999 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.42299999999999999 0.44800000000000001 0.060999999999999999</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_2">
+        <pose>0.001 0.20699999999999999 0.63500000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.36799999999999999 0.034000000000000002 0.60199999999999998</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_3">
+        <pose>0.001 -0.20699999999999999 0.63500000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.36799999999999999 0.034000000000000002 0.60199999999999998</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_4">
+        <pose>0.20599999999999999 0 0.63500000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.014 0.38 0.60199999999999998</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_5">
+        <pose>-0.0054999999999999997 0 0.63500000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.40899999999999997 0.38 0.042000000000000003</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_6">
+        <pose>-0.0035000000000000001 0 0.47399999999999998 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.40500000000000003 0.0060000000000000001 0.28000000000000003</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_7">
+        <pose>-0.0035000000000000001 0 0.79600000000000004 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.40500000000000003 0.0060000000000000001 0.28000000000000003</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_8">
+        <pose>0.0015 0 0.97699999999999998 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.42299999999999999 0.44800000000000001 0.082000000000000003</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_9">
+        <pose>-0.074999999999999997 0.182 0.251 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.10000000000000001 0.058000000000000003 0.043999999999999997</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_10">
+        <pose>-0.074999999999999997 -0.182 0.251 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.10000000000000001 0.058000000000000003 0.043999999999999997</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_11">
+        <pose>-0.085000000000000006 0.22600000000000001 0.28699999999999998 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.13 0.024 0.11600000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_12">
+        <pose>-0.085000000000000006 -0.22600000000000001 0.28699999999999998 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.13 0.024 0.11600000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_collision_13">
+        <pose>0.22120000000000001 0 0.93000000000000005 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.021000000000000001 0.14299999999999999 0.042999999999999997</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_fixed_joint_lump__display_link_collision_14">
+        <pose>-0.079600000000000004 0 1.0335000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.187 0.29399999999999998 0.035000000000000003</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="base_link_fixed_joint_lump__lidar_link_collision_15">
+        <pose>0.152 0 0.245 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.032000000000000001</length>
+            <radius>0.024299999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="base_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_aluminium.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.961250007 0.974999964 1 1</diffuse>
+          <ambient>0.961250007 0.974999964 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_silver_grey.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_2">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_contact_chrome.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_3">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_4">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_indicator_blue.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.34375 0.83375001 1 1</diffuse>
+          <ambient>0.34375 0.83375001 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_5">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_interior_white.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_6">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_light_white.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_7">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_seam_grey.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.469999969 0.479999989 0.5 1</diffuse>
+          <ambient>0.469999969 0.479999989 0.5 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_8">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_shell_white.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_9">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_stop_red.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.931250036 0.107500002 0.1175 1</diffuse>
+          <ambient>0.931250036 0.107500002 0.1175 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_10">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_stop_yellow.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 0.862500012 0.0975000039 1</diffuse>
+          <ambient>1 0.862500012 0.0975000039 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_visual_11">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/base_strip_grey.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.931250036 0.941250026 0.961250007 1</diffuse>
+          <ambient>0.931250036 0.941250026 0.961250007 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__camera_link_visual_12">
+        <pose>0.21829999999999999 0 0.92220000000000002 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/camera_sensor_black.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.1175 0.1175 0.132499993 1</diffuse>
+          <ambient>0.1175 0.1175 0.132499993 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__camera_lower_link_visual_13">
+        <pose>0.23530000000000001 0 0.19900000000000001 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/camera_lower_sensor_black.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.1175 0.1175 0.132499993 1</diffuse>
+          <ambient>0.1175 0.1175 0.132499993 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__camera_top_link_visual_14">
+        <pose>0.127 0 1.0306 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/camera_top_sensor_black.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.1175 0.1175 0.132499993 1</diffuse>
+          <ambient>0.1175 0.1175 0.132499993 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__display_link_visual_15">
+        <pose>-0.079600000000000004 0 1.0335000000000001 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/display_glass_black.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.0587499999 0.0587499999 0.0687500015 1</diffuse>
+          <ambient>0.0587499999 0.0587499999 0.0687500015 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__display_link_visual_16">
+        <pose>-0.079600000000000004 0 1.0335000000000001 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/display_screen_grey.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.293749988 0.313749969 0.352499992 1</diffuse>
+          <ambient>0.293749988 0.313749969 0.352499992 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__lidar_link_visual_17">
+        <pose>0.152 0 0.24424999999999999 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/lidar_aluminium.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.961250007 0.974999964 1 1</diffuse>
+          <ambient>0.961250007 0.974999964 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__lidar_link_visual_18">
+        <pose>0.152 0 0.24424999999999999 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/lidar_sensor_black.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.1175 0.1175 0.132499993 1</diffuse>
+          <ambient>0.1175 0.1175 0.132499993 1</ambient>
+        </material>
+      </visual>
+      <!-- Simulated sensors: provisional specifications; poses use existing fixed assembly frames. -->
+      <sensor name="camera" type="camera">
+        <pose relative_to="camera_link">0 0 0 0 0 0</pose>
+        <topic>/camera/image</topic>
+        <update_rate>15</update_rate>
+        <always_on>true</always_on>
+        <camera>
+          <horizontal_fov>1.0472</horizontal_fov>
+          <image>
+            <width>640</width>
+            <height>480</height>
+            <format>R8G8B8</format>
+          </image>
+          <clip>
+            <near>0.05</near>
+            <far>30</far>
+          </clip>
+        </camera>
+      </sensor>
+      <sensor name="camera_lower" type="camera">
+        <pose relative_to="camera_lower_link">0 0 0 0 0 0</pose>
+        <topic>/camera_lower/image</topic>
+        <update_rate>15</update_rate>
+        <always_on>true</always_on>
+        <camera>
+          <horizontal_fov>1.0472</horizontal_fov>
+          <image>
+            <width>640</width>
+            <height>480</height>
+            <format>R8G8B8</format>
+          </image>
+          <clip>
+            <near>0.05</near>
+            <far>30</far>
+          </clip>
+        </camera>
+      </sensor>
+      <sensor name="camera_top" type="camera">
+        <pose relative_to="camera_top_link">0 0 0 0 0 0</pose>
+        <topic>/camera_top/image</topic>
+        <update_rate>15</update_rate>
+        <always_on>true</always_on>
+        <camera>
+          <horizontal_fov>1.0472</horizontal_fov>
+          <image>
+            <width>640</width>
+            <height>480</height>
+            <format>R8G8B8</format>
+          </image>
+          <clip>
+            <near>0.05</near>
+            <far>30</far>
+          </clip>
+        </camera>
+      </sensor>
+      <sensor name="lidar" type="gpu_lidar">
+        <pose relative_to="lidar_link">0 0 0 0 0 0</pose>
+        <topic>/scan</topic>
+        <update_rate>10</update_rate>
+        <always_on>true</always_on>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>360</samples>
+              <resolution>1</resolution>
+              <min_angle>-3.14159265</min_angle>
+              <max_angle>3.14159265</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.1</min>
+            <max>12</max>
+            <resolution>0.01</resolution>
+          </range>
+        </lidar>
+      </sensor>
+      <sensor name="imu" type="imu">
+        <pose>0 0 0 0 0 0</pose>
+        <topic>/imu</topic>
+        <update_rate>50</update_rate>
+        <always_on>true</always_on>
+      </sensor>
+    </link>
+    <!-- ============================================================ -->
+    <!-- 02. DOORS -->
+    <!-- Each joint defines the hinge; its child link defines the physical door. -->
+    <!-- ============================================================ -->
+    <!-- door_1_joint : base_link -> door_1_link -->
+    <joint name="door_1_joint" type="revolute">
+      <pose relative_to="base_link">-0.183 0.21324599999999999 0.80674999999999997 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>door_1_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1.570796326794897</lower>
+          <upper>0</upper>
+          <effort>1</effort>
+          <velocity>1</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="door_1_link">
+      <pose relative_to="door_1_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.022499999999999999 -0.0974 -0.00025000000000000001 0 0 0</pose>
+        <mass>0.72614999999999996</mass>
+        <inertia>
+          <ixx>0.0091324700000000002</ixx>
+          <ixy>-0.00042874100000000001</ixy>
+          <ixz>4.3012899999999999e-06</ixz>
+          <iyy>0.0062644500000000004</iyy>
+          <iyz>1.4514900000000001e-05</iyz>
+          <izz>0.0030424200000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name="door_1_link_collision">
+        <pose>-0.02751 -0.12556999999999999 0 0 0 -0.076450000000000004</pose>
+        <geometry>
+          <box>
+            <size>0.012279999999999999 0.17360999999999999 0.32250000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="door_1_link_collision_1">
+        <pose>-0.010109999999999999 -0.020299999999999999 0 0 0 -0.55201999999999984</pose>
+        <geometry>
+          <box>
+            <size>0.013220000000000001 0.041669999999999999 0.32250000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="door_1_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/door_left_aluminium.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.961250007 0.974999964 1 1</diffuse>
+          <ambient>0.961250007 0.974999964 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="door_1_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/door_left_shell_white.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- door_2_joint : base_link -> door_2_link -->
+    <joint name="door_2_joint" type="revolute">
+      <pose relative_to="base_link">-0.183 -0.21324599999999999 0.80674999999999997 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>door_2_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>0</lower>
+          <upper>1.570796326794897</upper>
+          <effort>1</effort>
+          <velocity>1</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="door_2_link">
+      <pose relative_to="door_2_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.022499999999999999 0.0974 -0.00025000000000000001 0 0 0</pose>
+        <mass>0.72614999999999996</mass>
+        <inertia>
+          <ixx>0.0091324700000000002</ixx>
+          <ixy>0.00042874100000000001</ixy>
+          <ixz>4.3012899999999999e-06</ixz>
+          <iyy>0.0062644500000000004</iyy>
+          <iyz>-1.4514900000000001e-05</iyz>
+          <izz>0.0030424200000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name="door_2_link_collision">
+        <pose>-0.02751 0.12556999999999999 0 0 0 0.076450000000000004</pose>
+        <geometry>
+          <box>
+            <size>0.012279999999999999 0.17360999999999999 0.32250000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="door_2_link_collision_1">
+        <pose>-0.010109999999999999 0.020299999999999999 0 0 0 0.55201999999999984</pose>
+        <geometry>
+          <box>
+            <size>0.013220000000000001 0.041669999999999999 0.32250000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="door_2_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/door_right_aluminium.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.961250007 0.974999964 1 1</diffuse>
+          <ambient>0.961250007 0.974999964 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="door_2_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/door_right_shell_white.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- door_3_joint : base_link -> door_3_link -->
+    <joint name="door_3_joint" type="revolute">
+      <pose relative_to="base_link">-0.183 0.21324599999999999 0.48225000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>door_3_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1.570796326794897</lower>
+          <upper>0</upper>
+          <effort>1</effort>
+          <velocity>1</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="door_3_link">
+      <pose relative_to="door_3_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.022499999999999999 -0.0974 -0.00025000000000000001 0 0 0</pose>
+        <mass>0.72614999999999996</mass>
+        <inertia>
+          <ixx>0.0091324700000000002</ixx>
+          <ixy>-0.00042874100000000001</ixy>
+          <ixz>4.3012899999999999e-06</ixz>
+          <iyy>0.0062644500000000004</iyy>
+          <iyz>1.4514900000000001e-05</iyz>
+          <izz>0.0030424200000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name="door_3_link_collision">
+        <pose>-0.02751 -0.12556999999999999 0 0 0 -0.076450000000000004</pose>
+        <geometry>
+          <box>
+            <size>0.012279999999999999 0.17360999999999999 0.32250000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="door_3_link_collision_1">
+        <pose>-0.010109999999999999 -0.020299999999999999 0 0 0 -0.55201999999999984</pose>
+        <geometry>
+          <box>
+            <size>0.013220000000000001 0.041669999999999999 0.32250000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="door_3_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/door_left_aluminium.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.961250007 0.974999964 1 1</diffuse>
+          <ambient>0.961250007 0.974999964 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="door_3_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/door_left_shell_white.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- door_4_joint : base_link -> door_4_link -->
+    <joint name="door_4_joint" type="revolute">
+      <pose relative_to="base_link">-0.183 -0.21324599999999999 0.48225000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>door_4_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>0</lower>
+          <upper>1.570796326794897</upper>
+          <effort>1</effort>
+          <velocity>1</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="door_4_link">
+      <pose relative_to="door_4_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.022499999999999999 0.0974 -0.00025000000000000001 0 0 0</pose>
+        <mass>0.72614999999999996</mass>
+        <inertia>
+          <ixx>0.0091324700000000002</ixx>
+          <ixy>0.00042874100000000001</ixy>
+          <ixz>4.3012899999999999e-06</ixz>
+          <iyy>0.0062644500000000004</iyy>
+          <iyz>-1.4514900000000001e-05</iyz>
+          <izz>0.0030424200000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name="door_4_link_collision">
+        <pose>-0.02751 0.12556999999999999 0 0 0 0.076450000000000004</pose>
+        <geometry>
+          <box>
+            <size>0.012279999999999999 0.17360999999999999 0.32250000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="door_4_link_collision_1">
+        <pose>-0.010109999999999999 0.020299999999999999 0 0 0 0.55201999999999984</pose>
+        <geometry>
+          <box>
+            <size>0.013220000000000001 0.041669999999999999 0.32250000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="door_4_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/door_right_aluminium.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.961250007 0.974999964 1 1</diffuse>
+          <ambient>0.961250007 0.974999964 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="door_4_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/door_right_shell_white.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- ============================================================ -->
+    <!-- 03. POWERED DRIVE WHEELS -->
+    <!-- Left and right drive wheel joints and links. -->
+    <!-- ============================================================ -->
+    <!-- drive_left_wheel_joint : base_link -> drive_left_wheel_link -->
+    <joint name="drive_left_wheel_joint" type="revolute">
+      <pose relative_to="base_link">-0.0050000000000000001 0.23000000000000001 0.089999999999999997
+        0 0 0</pose>
+      <parent>base_link</parent>
+      <child>drive_left_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="drive_left_wheel_link">
+      <pose relative_to="drive_left_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>1.7756000000000001</mass>
+        <inertia>
+          <ixx>0.0034397500000000001</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0065887200000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.0034397500000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name="drive_left_wheel_link_collision">
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.035999999999999997</length>
+            <radius>0.089999999999999997</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="drive_left_wheel_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/drive_wheel_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+      <visual name="drive_left_wheel_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/drive_wheel_rim_grey.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="drive_left_wheel_link_visual_2">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/drive_wheel_tyre_rubber.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.127499998 0.127499998 0.132499993 1</diffuse>
+          <ambient>0.127499998 0.127499998 0.132499993 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- drive_right_wheel_joint : base_link -> drive_right_wheel_link -->
+    <joint name="drive_right_wheel_joint" type="revolute">
+      <pose relative_to="base_link">-0.0050000000000000001 -0.23000000000000001 0.089999999999999997
+        0 0 0</pose>
+      <parent>base_link</parent>
+      <child>drive_right_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="drive_right_wheel_link">
+      <pose relative_to="drive_right_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>1.7756000000000001</mass>
+        <inertia>
+          <ixx>0.0034397500000000001</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0065887200000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.0034397500000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name="drive_right_wheel_link_collision">
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.035999999999999997</length>
+            <radius>0.089999999999999997</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="drive_right_wheel_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/drive_wheel_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+      <visual name="drive_right_wheel_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/drive_wheel_rim_grey.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="drive_right_wheel_link_visual_2">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/drive_wheel_tyre_rubber.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.127499998 0.127499998 0.132499993 1</diffuse>
+          <ambient>0.127499998 0.127499998 0.132499993 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- ============================================================ -->
+    <!-- 04. PASSIVE CASTER ASSEMBLIES -->
+    <!-- Each caster has a swivel joint and a rolling wheel joint. -->
+    <!-- ============================================================ -->
+    <!-- front_left_caster_joint : base_link -> front_left_caster_link -->
+    <joint name="front_left_caster_joint" type="revolute">
+      <pose relative_to="base_link">0.182 0.17799999999999999 0.075999999999999998 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>front_left_caster_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="front_left_caster_link">
+      <pose relative_to="front_left_caster_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.0039399999999999999 0 -0.017479999999999999 0 0 0</pose>
+        <mass>0.023234999999999999</mass>
+        <inertia>
+          <ixx>7.1444700000000004e-06</ixx>
+          <ixy>0</ixy>
+          <ixz>-2.1355999999999999e-06</ixz>
+          <iyy>8.1255300000000008e-06</iyy>
+          <iyz>0</iyz>
+          <izz>5.0717400000000003e-06</izz>
+        </inertia>
+      </inertial>
+      <collision name="front_left_caster_link_collision">
+        <pose>0 0 -0.0080000000000000002 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.0080000000000000002</length>
+            <radius>0.021999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="front_left_caster_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- front_left_wheel_joint : front_left_caster_link -> front_left_wheel_link -->
+    <joint name="front_left_wheel_joint" type="revolute">
+      <pose relative_to="front_left_caster_link">-0.017999999999999999 0 -0.045999999999999999 0 0 0</pose>
+      <parent>front_left_caster_link</parent>
+      <child>front_left_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="front_left_wheel_link">
+      <pose relative_to="front_left_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.11564000000000001</mass>
+        <inertia>
+          <ixx>5.1616300000000002e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>5.4771600000000003e-05</iyy>
+          <iyz>0</iyz>
+          <izz>5.1616300000000002e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="front_left_wheel_link_collision">
+        <pose>0 0.0135 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.019</length>
+            <radius>0.029999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="front_left_wheel_link_collision_1">
+        <pose>0 -0.0135 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.019</length>
+            <radius>0.029999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="front_left_wheel_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_wheel_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+      <visual name="front_left_wheel_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_wheel_tyre_rubber.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.127499998 0.127499998 0.132499993 1</diffuse>
+          <ambient>0.127499998 0.127499998 0.132499993 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- front_right_caster_joint : base_link -> front_right_caster_link -->
+    <joint name="front_right_caster_joint" type="revolute">
+      <pose relative_to="base_link">0.182 -0.17799999999999999 0.075999999999999998 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>front_right_caster_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="front_right_caster_link">
+      <pose relative_to="front_right_caster_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.0039399999999999999 0 -0.017479999999999999 0 0 0</pose>
+        <mass>0.023234999999999999</mass>
+        <inertia>
+          <ixx>7.1444700000000004e-06</ixx>
+          <ixy>0</ixy>
+          <ixz>-2.1355999999999999e-06</ixz>
+          <iyy>8.1255300000000008e-06</iyy>
+          <iyz>0</iyz>
+          <izz>5.0717400000000003e-06</izz>
+        </inertia>
+      </inertial>
+      <collision name="front_right_caster_link_collision">
+        <pose>0 0 -0.0080000000000000002 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.0080000000000000002</length>
+            <radius>0.021999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="front_right_caster_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- front_right_wheel_joint : front_right_caster_link -> front_right_wheel_link -->
+    <joint name="front_right_wheel_joint" type="revolute">
+      <pose relative_to="front_right_caster_link">-0.017999999999999999 0 -0.045999999999999999 0 0
+        0</pose>
+      <parent>front_right_caster_link</parent>
+      <child>front_right_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="front_right_wheel_link">
+      <pose relative_to="front_right_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.11564000000000001</mass>
+        <inertia>
+          <ixx>5.1616300000000002e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>5.4771600000000003e-05</iyy>
+          <iyz>0</iyz>
+          <izz>5.1616300000000002e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="front_right_wheel_link_collision">
+        <pose>0 0.0135 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.019</length>
+            <radius>0.029999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="front_right_wheel_link_collision_1">
+        <pose>0 -0.0135 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.019</length>
+            <radius>0.029999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="front_right_wheel_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_wheel_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+      <visual name="front_right_wheel_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_wheel_tyre_rubber.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.127499998 0.127499998 0.132499993 1</diffuse>
+          <ambient>0.127499998 0.127499998 0.132499993 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- rear_left_caster_joint : base_link -> rear_left_caster_link -->
+    <joint name="rear_left_caster_joint" type="revolute">
+      <pose relative_to="base_link">-0.19500000000000001 0.17799999999999999 0.075999999999999998 0
+        0 0</pose>
+      <parent>base_link</parent>
+      <child>rear_left_caster_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rear_left_caster_link">
+      <pose relative_to="rear_left_caster_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.0039399999999999999 0 -0.017479999999999999 0 0 0</pose>
+        <mass>0.023234999999999999</mass>
+        <inertia>
+          <ixx>7.1444700000000004e-06</ixx>
+          <ixy>0</ixy>
+          <ixz>-2.1355999999999999e-06</ixz>
+          <iyy>8.1255300000000008e-06</iyy>
+          <iyz>0</iyz>
+          <izz>5.0717400000000003e-06</izz>
+        </inertia>
+      </inertial>
+      <collision name="rear_left_caster_link_collision">
+        <pose>0 0 -0.0080000000000000002 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.0080000000000000002</length>
+            <radius>0.021999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="rear_left_caster_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- rear_left_wheel_joint : rear_left_caster_link -> rear_left_wheel_link -->
+    <joint name="rear_left_wheel_joint" type="revolute">
+      <pose relative_to="rear_left_caster_link">-0.017999999999999999 0 -0.045999999999999999 0 0 0</pose>
+      <parent>rear_left_caster_link</parent>
+      <child>rear_left_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rear_left_wheel_link">
+      <pose relative_to="rear_left_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.11564000000000001</mass>
+        <inertia>
+          <ixx>5.1616300000000002e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>5.4771600000000003e-05</iyy>
+          <iyz>0</iyz>
+          <izz>5.1616300000000002e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rear_left_wheel_link_collision">
+        <pose>0 0.0135 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.019</length>
+            <radius>0.029999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="rear_left_wheel_link_collision_1">
+        <pose>0 -0.0135 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.019</length>
+            <radius>0.029999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="rear_left_wheel_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_wheel_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+      <visual name="rear_left_wheel_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_wheel_tyre_rubber.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.127499998 0.127499998 0.132499993 1</diffuse>
+          <ambient>0.127499998 0.127499998 0.132499993 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- rear_right_caster_joint : base_link -> rear_right_caster_link -->
+    <joint name="rear_right_caster_joint" type="revolute">
+      <pose relative_to="base_link">-0.19500000000000001 -0.17799999999999999 0.075999999999999998 0
+        0 0</pose>
+      <parent>base_link</parent>
+      <child>rear_right_caster_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rear_right_caster_link">
+      <pose relative_to="rear_right_caster_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.0039399999999999999 0 -0.017479999999999999 0 0 0</pose>
+        <mass>0.023234999999999999</mass>
+        <inertia>
+          <ixx>7.1444700000000004e-06</ixx>
+          <ixy>0</ixy>
+          <ixz>-2.1355999999999999e-06</ixz>
+          <iyy>8.1255300000000008e-06</iyy>
+          <iyz>0</iyz>
+          <izz>5.0717400000000003e-06</izz>
+        </inertia>
+      </inertial>
+      <collision name="rear_right_caster_link_collision">
+        <pose>0 0 -0.0080000000000000002 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.0080000000000000002</length>
+            <radius>0.021999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="rear_right_caster_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- rear_right_wheel_joint : rear_right_caster_link -> rear_right_wheel_link -->
+    <joint name="rear_right_wheel_joint" type="revolute">
+      <pose relative_to="rear_right_caster_link">-0.017999999999999999 0 -0.045999999999999999 0 0 0</pose>
+      <parent>rear_right_caster_link</parent>
+      <child>rear_right_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rear_right_wheel_link">
+      <pose relative_to="rear_right_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.11564000000000001</mass>
+        <inertia>
+          <ixx>5.1616300000000002e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>5.4771600000000003e-05</iyy>
+          <iyz>0</iyz>
+          <izz>5.1616300000000002e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rear_right_wheel_link_collision">
+        <pose>0 0.0135 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.019</length>
+            <radius>0.029999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="rear_right_wheel_link_collision_1">
+        <pose>0 -0.0135 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.019</length>
+            <radius>0.029999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name="rear_right_wheel_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_wheel_dark_plastic.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.234999999 0.24000001 0.254999995 1</diffuse>
+          <ambient>0.234999999 0.24000001 0.254999995 1</ambient>
+        </material>
+      </visual>
+      <visual name="rear_right_wheel_link_visual_1">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://delivery_robot_description/meshes/caster_wheel_tyre_rubber.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.127499998 0.127499998 0.132499993 1</diffuse>
+          <ambient>0.127499998 0.127499998 0.132499993 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <!-- ============================================================ -->
+    <!-- 05. REFERENCE FRAMES -->
+    <!-- Fixed assembly coordinate frames retained by URDF conversion. -->
+    <!-- ============================================================ -->
+    <frame name="camera_joint" attached_to="base_link">
+      <pose>0.21829999999999999 0 0.92220000000000002 0 0 0</pose>
+    </frame>
+    <frame name="camera_link" attached_to="camera_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="camera_lower_joint" attached_to="base_link">
+      <pose>0.23530000000000001 0 0.19900000000000001 0 0 0</pose>
+    </frame>
+    <frame name="camera_lower_link" attached_to="camera_lower_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="camera_top_joint" attached_to="base_link">
+      <pose>0.127 0 1.0306 0 0 0</pose>
+    </frame>
+    <frame name="camera_top_link" attached_to="camera_top_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="display_joint" attached_to="base_link">
+      <pose>-0.079600000000000004 0 1.0335000000000001 0 0 0</pose>
+    </frame>
+    <frame name="display_link" attached_to="display_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="lidar_joint" attached_to="base_link">
+      <pose>0.152 0 0.24424999999999999 0 0 0</pose>
+    </frame>
+    <frame name="lidar_link" attached_to="lidar_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <!-- ============================================================ -->
+    <!-- 06. CONTROL PLUGINS -->
+    <!-- Existing working door controller. Add future controllers here. -->
+    <!-- ============================================================ -->
+    <plugin filename="gz-sim-joint-position-controller-system"
+      name="gz::sim::systems::JointPositionController">
+      <joint_name>door_1_joint</joint_name>
+      <topic>/door_1/cmd_pos</topic>
+      <p_gain>10</p_gain>
+      <i_gain>0</i_gain>
+      <d_gain>1</d_gain>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system"
+      name="gz::sim::systems::JointPositionController">
+      <joint_name>door_2_joint</joint_name>
+      <topic>/door_2/cmd_pos</topic>
+      <p_gain>10</p_gain>
+      <i_gain>0</i_gain>
+      <d_gain>1</d_gain>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system"
+      name="gz::sim::systems::JointPositionController">
+      <joint_name>door_3_joint</joint_name>
+      <topic>/door_3/cmd_pos</topic>
+      <p_gain>10</p_gain>
+      <i_gain>0</i_gain>
+      <d_gain>1</d_gain>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system"
+      name="gz::sim::systems::JointPositionController">
+      <joint_name>door_4_joint</joint_name>
+      <topic>/door_4/cmd_pos</topic>
+      <p_gain>10</p_gain>
+      <i_gain>0</i_gain>
+      <d_gain>1</d_gain>
+    </plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system"
+      name="gz::sim::systems::JointStatePublisher">
+      <topic>/joint_states</topic>
+    </plugin>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>drive_left_wheel_joint</left_joint>
+      <right_joint>drive_right_wheel_joint</right_joint>
+      <wheel_separation>0.46</wheel_separation>
+      <wheel_radius>0.09</wheel_radius>
+      <topic>/cmd_vel</topic>
+      <odom_topic>/odom</odom_topic>
+      <tf_topic>/odom_tf</tf_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_link</child_frame_id>
+      <odom_publish_frequency>50</odom_publish_frequency>
+    </plugin>
+  </model>
+</sdf>
