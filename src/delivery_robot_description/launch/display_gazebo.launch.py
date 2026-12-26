@@ -20,7 +20,7 @@ def generate_launch_description():
     ros_gz_sim_share = get_package_share_directory('ros_gz_sim')
 
     xacro_file = os.path.join(package_share, 'urdf', 'delivery_robot.urdf.xacro')
-    sdf_file = os.path.join(package_share, 'urdf', 'delivery_robot_updated.sdf')
+    sdf_file = os.path.join(package_share, 'urdf', 'delivery_robot.sdf')
     world_file = os.path.join(package_share, 'urdf', 'delivery_world.sdf')
     bridge_config = os.path.join(package_share, 'urdf', 'delivery_bridge.yaml')
     rviz_config = os.path.join(package_share, 'rviz', 'delivery_robot.rviz')
