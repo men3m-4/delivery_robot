@@ -1,0 +1,139 @@
+--- a/src/delivery_robot_description/urdf/links.xacro
++++ b/src/delivery_robot_description/urdf/links.xacro
+@@ -202,4 +202,9 @@
+     <xacro:mesh_visual mesh="camera_top_sensor_black" material="sensor_black"/>
+   </link>
+ 
++  <!-- Camera optical reference frames (REP 103); no physical geometry. -->
++  <link name="camera_optical_frame"/>
++  <link name="camera_lower_optical_frame"/>
++  <link name="camera_top_optical_frame"/>
++
+ </robot>
+--- a/src/delivery_robot_description/urdf/joints.xacro
++++ b/src/delivery_robot_description/urdf/joints.xacro
+@@ -60,4 +60,23 @@
+   <xacro:fixed_joint name="camera_lower_joint" child="camera_lower_link" xyz="0.2353 0 0.199"/>
+   <xacro:fixed_joint name="camera_top_joint" child="camera_top_link" xyz="0.127 0 1.0306"/>
+ 
++  <!-- Camera body axes (X forward) to optical axes (Z forward). -->
++  <joint name="camera_optical_joint" type="fixed">
++    <parent link="camera_link"/>
++    <child link="camera_optical_frame"/>
++    <origin xyz="0 0 0" rpy="${-pi / 2} 0 ${-pi / 2}"/>
++  </joint>
++
++  <joint name="camera_lower_optical_joint" type="fixed">
++    <parent link="camera_lower_link"/>
++    <child link="camera_lower_optical_frame"/>
++    <origin xyz="0 0 0" rpy="${-pi / 2} 0 ${-pi / 2}"/>
++  </joint>
++
++  <joint name="camera_top_optical_joint" type="fixed">
++    <parent link="camera_top_link"/>
++    <child link="camera_top_optical_frame"/>
++    <origin xyz="0 0 0" rpy="${-pi / 2} 0 ${-pi / 2}"/>
++  </joint>
++
+ </robot>
+--- a/src/delivery_robot_description/urdf/delivery_robot_updated.sdf
++++ b/src/delivery_robot_description/urdf/delivery_robot_updated.sdf
+@@ -399,9 +399,12 @@
+       <sensor name="camera" type="camera">
+         <pose relative_to="camera_link">0 0 0 0 0 0</pose>
+         <topic>/camera/image</topic>
++        <gz_frame_id>camera_optical_frame</gz_frame_id>
+         <update_rate>15</update_rate>
+         <always_on>true</always_on>
+         <camera>
++          <optical_frame_id>camera_optical_frame</optical_frame_id>
++          <camera_info_topic>/camera/camera_info</camera_info_topic>
+           <horizontal_fov>1.0472</horizontal_fov>
+           <image>
+             <width>640</width>
+@@ -417,9 +420,12 @@
+       <sensor name="camera_lower" type="camera">
+         <pose relative_to="camera_lower_link">0 0 0 0 0 0</pose>
+         <topic>/camera_lower/image</topic>
++        <gz_frame_id>camera_lower_optical_frame</gz_frame_id>
+         <update_rate>15</update_rate>
+         <always_on>true</always_on>
+         <camera>
++          <optical_frame_id>camera_lower_optical_frame</optical_frame_id>
++          <camera_info_topic>/camera_lower/camera_info</camera_info_topic>
+           <horizontal_fov>1.0472</horizontal_fov>
+           <image>
+             <width>640</width>
+@@ -435,9 +441,12 @@
+       <sensor name="camera_top" type="camera">
+         <pose relative_to="camera_top_link">0 0 0 0 0 0</pose>
+         <topic>/camera_top/image</topic>
++        <gz_frame_id>camera_top_optical_frame</gz_frame_id>
+         <update_rate>15</update_rate>
+         <always_on>true</always_on>
+         <camera>
++          <optical_frame_id>camera_top_optical_frame</optical_frame_id>
++          <camera_info_topic>/camera_top/camera_info</camera_info_topic>
+           <horizontal_fov>1.0472</horizontal_fov>
+           <image>
+             <width>640</width>
+@@ -1489,17 +1498,26 @@
+     <frame name="camera_link" attached_to="camera_joint">
+       <pose>0 0 0 0 0 0</pose>
+     </frame>
++    <frame name="camera_optical_frame" attached_to="camera_link">
++      <pose>0 0 0 -1.5707963267948966 0 -1.5707963267948966</pose>
++    </frame>
+     <frame name="camera_lower_joint" attached_to="base_link">
+       <pose>0.23530000000000001 0 0.19900000000000001 0 0 0</pose>
+     </frame>
+     <frame name="camera_lower_link" attached_to="camera_lower_joint">
+       <pose>0 0 0 0 0 0</pose>
+     </frame>
++    <frame name="camera_lower_optical_frame" attached_to="camera_lower_link">
++      <pose>0 0 0 -1.5707963267948966 0 -1.5707963267948966</pose>
++    </frame>
+     <frame name="camera_top_joint" attached_to="base_link">
+       <pose>0.127 0 1.0306 0 0 0</pose>
+     </frame>
+     <frame name="camera_top_link" attached_to="camera_top_joint">
+       <pose>0 0 0 0 0 0</pose>
++    </frame>
++    <frame name="camera_top_optical_frame" attached_to="camera_top_link">
++      <pose>0 0 0 -1.5707963267948966 0 -1.5707963267948966</pose>
+     </frame>
+     <frame name="display_joint" attached_to="base_link">
+       <pose>-0.079600000000000004 0 1.0335000000000001 0 0 0</pose>
+--- a/src/delivery_robot_description/urdf/delivery_bridge.yaml
++++ b/src/delivery_robot_description/urdf/delivery_bridge.yaml
+@@ -48,15 +48,30 @@
+   ros_type_name: sensor_msgs/msg/Image
+   gz_type_name: gz.msgs.Image
+   direction: GZ_TO_ROS
++- ros_topic_name: /camera/camera_info
++  gz_topic_name: /camera/camera_info
++  ros_type_name: sensor_msgs/msg/CameraInfo
++  gz_type_name: gz.msgs.CameraInfo
++  direction: GZ_TO_ROS
+ - ros_topic_name: /camera_lower/image
+   gz_topic_name: /camera_lower/image
+   ros_type_name: sensor_msgs/msg/Image
+   gz_type_name: gz.msgs.Image
+   direction: GZ_TO_ROS
++- ros_topic_name: /camera_lower/camera_info
++  gz_topic_name: /camera_lower/camera_info
++  ros_type_name: sensor_msgs/msg/CameraInfo
++  gz_type_name: gz.msgs.CameraInfo
++  direction: GZ_TO_ROS
+ - ros_topic_name: /camera_top/image
+   gz_topic_name: /camera_top/image
+   ros_type_name: sensor_msgs/msg/Image
+   gz_type_name: gz.msgs.Image
++  direction: GZ_TO_ROS
++- ros_topic_name: /camera_top/camera_info
++  gz_topic_name: /camera_top/camera_info
++  ros_type_name: sensor_msgs/msg/CameraInfo
++  gz_type_name: gz.msgs.CameraInfo
+   direction: GZ_TO_ROS
+ - ros_topic_name: /scan
+   gz_topic_name: /scan
