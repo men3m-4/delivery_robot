@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <material name="shell_white">
+    <color rgba="0.988 0.988 0.980 1.0"/>
+  </material>
+
+  <material name="silver_grey">
+    <color rgba="0.886 0.894 0.910 1.0"/>
+  </material>
+
+  <material name="strip_grey">
+    <color rgba="0.745 0.753 0.769 1.0"/>
+  </material>
+
+  <material name="seam_grey">
+    <color rgba="0.376 0.384 0.400 1.0"/>
+  </material>
+
+  <material name="interior_white">
+    <color rgba="0.965 0.973 0.980 1.0"/>
+  </material>
+
+  <material name="light_white">
+    <color rgba="1.000 1.000 0.980 1.0"/>
+  </material>
+
+  <material name="aluminium">
+    <color rgba="0.769 0.780 0.800 1.0"/>
+  </material>
+
+  <material name="contact_chrome">
+    <color rgba="0.851 0.859 0.871 1.0"/>
+  </material>
+
+  <material name="glass_black">
+    <color rgba="0.047 0.047 0.055 1.0"/>
+  </material>
+
+  <material name="screen_grey">
+    <color rgba="0.235 0.251 0.282 1.0"/>
+  </material>
+
+  <material name="sensor_black">
+    <color rgba="0.094 0.094 0.106 1.0"/>
+  </material>
+
+  <material name="tyre_rubber">
+    <color rgba="0.102 0.102 0.106 1.0"/>
+  </material>
+
+  <material name="dark_plastic">
+    <color rgba="0.188 0.192 0.204 1.0"/>
+  </material>
+
+  <material name="rim_grey">
+    <color rgba="0.871 0.878 0.890 1.0"/>
+  </material>
+
+  <material name="stop_red">
+    <color rgba="0.745 0.086 0.094 1.0"/>
+  </material>
+
+  <material name="stop_yellow">
+    <color rgba="0.925 0.690 0.078 1.0"/>
+  </material>
+
+  <material name="indicator_blue">
+    <color rgba="0.275 0.667 1.000 1.0"/>
+  </material>
+
+</robot>
